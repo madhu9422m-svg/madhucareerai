@@ -1,0 +1,8 @@
+MADHU CAREER AI AUTOMATION PATCH
+
+Includes:
+- Updated Supabase 15-minute Cron setup SQL with Vault-secret preflight checks.
+- Read-only SQL verification for prerequisite tables, Vault secrets, agent roster and Cron run history.
+- Correct ordered installation/deployment guide.
+
+Important: this is a code/configuration patch only. It does not run SQL against your Supabase project, deploy the Edge Function, create Vercel secrets, or turn on a user's automation. Current backend scheduled path executes Master/Manager + Job Search + Job Matching only; remaining specialist handlers are not represented as complete.

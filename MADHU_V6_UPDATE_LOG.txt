@@ -1,0 +1,108 @@
+﻿2026-12-11 15:15:39 ERROR: MADHU_V6_PATCH.zip is missing. Re-extract the complete V6 package.
+2026-12-11 15:15:54 ERROR: MADHU_V6_PATCH.zip is missing. Re-extract the complete V6 package.
+2026-12-11 15:18:29 ERROR: MADHU_V6_PATCH.zip is missing. Re-extract the complete V6 package.
+2026-12-11 15:21:31 Project: C:\Users\cmk\Pictures\MADHU_CAREER_AI_Automation_Required\MADHU_CAREER_AI
+2026-12-11 15:21:31 Backup: C:\Users\cmk\Pictures\MADHU_CAREER_AI_Automation_Required\MADHU_CAREER_AI\backup\MADHU_V6_1_20261211_152131
+2026-12-11 15:21:31 Updated: app\globals.css
+2026-12-11 15:21:31 Updated: app\admin\layout.tsx
+2026-12-11 15:21:31 Updated: app\admin\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\analytics\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\automation\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\integrations\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\jobs\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\mail\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\notifications\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\roles\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\roles\role-discovery-panel.tsx
+2026-12-11 15:21:31 Updated: app\admin\security\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\settings\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\sources\page.tsx
+2026-12-11 15:21:31 Updated: app\admin\users\page.tsx
+2026-12-11 15:21:31 Updated: app\api\admin\roles\route.ts
+2026-12-11 15:21:31 Updated: app\api\admin\roles\discover\route.ts
+2026-12-11 15:21:31 Updated: app\api\admin\system-health\route.ts
+2026-12-11 15:21:31 Updated: app\api\automation\run\route.ts
+2026-12-11 15:21:31 Updated: app\api\integrations\google\callback\route.ts
+2026-12-11 15:21:31 Updated: app\api\integrations\google\connect\route.ts
+2026-12-11 15:21:31 Updated: app\api\integrations\google\inbox\route.ts
+2026-12-11 15:21:31 Updated: app\dashboard\page.tsx
+2026-12-11 15:21:31 Updated: app\dashboard\mail\page.tsx
+2026-12-11 15:21:31 Updated: app\dashboard\settings\gmail-inbox.tsx
+2026-12-11 15:21:31 Updated: app\dashboard\settings\page.tsx
+2026-12-11 15:21:31 Updated: app\login\page.tsx
+2026-12-11 15:21:31 Updated: lib\role-discovery.ts
+2026-12-11 15:21:31 Updated: supabase\madhu_full_repair.sql
+2026-12-11 15:21:32 Updated: supabase\promote_admin.sql
+2026-12-11 15:21:32 Patch copied. .env.local was not included or modified.
+2026-12-11 15:21:32 Running TypeScript validation.
+2026-12-11 15:21:40 ERROR: TypeScript validation failed. See MADHU_V6_TYPESCRIPT_LOG.txt
+2026-12-11 15:22:36 Project: C:\Users\cmk\Pictures\MADHU_CAREER_AI_Automation_Required\MADHU_CAREER_AI
+2026-12-11 15:22:36 Backup: C:\Users\cmk\Pictures\MADHU_CAREER_AI_Automation_Required\MADHU_CAREER_AI\backup\MADHU_V6_1_20261211_152236
+2026-12-11 15:22:36 Updated: app\globals.css
+2026-12-11 15:22:36 Updated: app\admin\layout.tsx
+2026-12-11 15:22:36 Updated: app\admin\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\analytics\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\automation\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\integrations\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\jobs\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\mail\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\notifications\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\roles\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\roles\role-discovery-panel.tsx
+2026-12-11 15:22:36 Updated: app\admin\security\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\settings\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\sources\page.tsx
+2026-12-11 15:22:36 Updated: app\admin\users\page.tsx
+2026-12-11 15:22:36 Updated: app\api\admin\roles\route.ts
+2026-12-11 15:22:36 Updated: app\api\admin\roles\discover\route.ts
+2026-12-11 15:22:36 Updated: app\api\admin\system-health\route.ts
+2026-12-11 15:22:36 Updated: app\api\automation\run\route.ts
+2026-12-11 15:22:36 Updated: app\api\integrations\google\callback\route.ts
+2026-12-11 15:22:36 Updated: app\api\integrations\google\connect\route.ts
+2026-12-11 15:22:36 Updated: app\api\integrations\google\inbox\route.ts
+2026-12-11 15:22:36 Updated: app\dashboard\page.tsx
+2026-12-11 15:22:36 Updated: app\dashboard\mail\page.tsx
+2026-12-11 15:22:36 Updated: app\dashboard\settings\gmail-inbox.tsx
+2026-12-11 15:22:36 Updated: app\dashboard\settings\page.tsx
+2026-12-11 15:22:36 Updated: app\login\page.tsx
+2026-12-11 15:22:37 Updated: lib\role-discovery.ts
+2026-12-11 15:22:37 Updated: supabase\madhu_full_repair.sql
+2026-12-11 15:22:37 Updated: supabase\promote_admin.sql
+2026-12-11 15:22:37 Patch copied. .env.local was not included or modified.
+2026-12-11 15:22:37 Running TypeScript validation.
+2026-12-11 15:22:42 ERROR: TypeScript validation failed. See MADHU_V6_TYPESCRIPT_LOG.txt
+2026-12-11 15:22:53 Project: C:\Users\cmk\Pictures\MADHU_CAREER_AI_Automation_Required\MADHU_CAREER_AI
+2026-12-11 15:22:53 Backup: C:\Users\cmk\Pictures\MADHU_CAREER_AI_Automation_Required\MADHU_CAREER_AI\backup\MADHU_V6_1_20261211_152253
+2026-12-11 15:22:53 Updated: app\globals.css
+2026-12-11 15:22:53 Updated: app\admin\layout.tsx
+2026-12-11 15:22:53 Updated: app\admin\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\analytics\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\automation\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\integrations\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\jobs\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\mail\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\notifications\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\roles\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\roles\role-discovery-panel.tsx
+2026-12-11 15:22:53 Updated: app\admin\security\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\settings\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\sources\page.tsx
+2026-12-11 15:22:53 Updated: app\admin\users\page.tsx
+2026-12-11 15:22:53 Updated: app\api\admin\roles\route.ts
+2026-12-11 15:22:53 Updated: app\api\admin\roles\discover\route.ts
+2026-12-11 15:22:53 Updated: app\api\admin\system-health\route.ts
+2026-12-11 15:22:53 Updated: app\api\automation\run\route.ts
+2026-12-11 15:22:53 Updated: app\api\integrations\google\callback\route.ts
+2026-12-11 15:22:53 Updated: app\api\integrations\google\connect\route.ts
+2026-12-11 15:22:53 Updated: app\api\integrations\google\inbox\route.ts
+2026-12-11 15:22:53 Updated: app\dashboard\page.tsx
+2026-12-11 15:22:53 Updated: app\dashboard\mail\page.tsx
+2026-12-11 15:22:53 Updated: app\dashboard\settings\gmail-inbox.tsx
+2026-12-11 15:22:53 Updated: app\dashboard\settings\page.tsx
+2026-12-11 15:22:53 Updated: app\login\page.tsx
+2026-12-11 15:22:53 Updated: lib\role-discovery.ts
+2026-12-11 15:22:53 Updated: supabase\madhu_full_repair.sql
+2026-12-11 15:22:53 Updated: supabase\promote_admin.sql
+2026-12-11 15:22:53 Patch copied. .env.local was not included or modified.
+2026-12-11 15:22:53 Running TypeScript validation.
+2026-12-11 15:22:59 ERROR: TypeScript validation failed. See MADHU_V6_TYPESCRIPT_LOG.txt

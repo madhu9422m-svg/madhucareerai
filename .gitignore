@@ -1,0 +1,58 @@
+node_modules
+.next
+.env.local
+.env
+.vercel
+
+# MADHU CAREER AI - Sensitive files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+secrets/
+credentials/
+service-account*.json
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+coverage/
+
+# Local Supabase state
+supabase/.temp/
+
+# Logs and temporary files
+*.log
+*.tsbuildinfo
+*.bak
+*.backup
+
+# Local backups and archives
+MADHU_CAREER_AI_BACKUP_*/
+MADHU_CAREER_AI_SOURCE_AUDIT.zip
+
+
+# Temporary project backups
+*.bak-*
+*.old
+*.tmp
+
+# Old repair and update packages
+MADHU_CAREER_AI_REPAIR_ADMIN_V4/
+madhu_v3/
+*.lnk
+
+.env.local
+node_modules
+.next
+_backup*
+*.bak*
